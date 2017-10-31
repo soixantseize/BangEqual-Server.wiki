@@ -18,7 +18,12 @@ https://medium.com/@justinminh225/venture-into-amazon-web-service-deployment-wit
 https://stackoverflow.com/questions/28643573/how-to-set-an-environment-variable-in-amazon-ec2
 
 * Create VPC
-http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Tutorials.WebServerDB.CreateVPC.html
+1. follow these tutorials from amazon, pay attention to VPC's and subnets http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Tutorials.WebServerDB.CreateVPC.html
+2. From RDS Manager, Needed to create new subnet group
+3. From VPC Manager --> Elastic IPs, Needed to allocate new address
+
+
+
 5. Using Amazon Linux AMI command line, download remote git repository
 
 6. Run application, webserver hosting on localhost:5000
