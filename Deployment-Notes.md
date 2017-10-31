@@ -4,6 +4,7 @@ Amazon EC2 Instructions
 
 1. Create EC2 Instance, Amazon Linux AMI free tier and install .Net Core 1.1 and Git
 http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-net-core-web-app-on-aws-running-linux-with-dynamodb-part-2/
+* Make sure you already have security groups and subnets configured first
 
 2. Create RDS Instance and use Postgres 9.4
 *Use default security settings when creating RDS instance so that you can connect with pgAdmin
