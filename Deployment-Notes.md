@@ -5,18 +5,22 @@ Amazon EC2 Instructions
 1. Create EC2 Instance, Amazon Linux AMI free tier and install .Net Core 1.1 and Git
 http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-net-core-web-app-on-aws-running-linux-with-dynamodb-part-2/
 
-2.Create RDS Instance and use Postgres 9.4
+2. Create RDS Instance and use Postgres 9.4
 *Use default security settings when creating RDS instance so that you can connect with pgAdmin
 
-3.Using pdAdmin create a .dump file from local database and restore it to remote db
+3. Using pdAdmin create a .dump file from local database and restore it to remote db
 *Establish new pgAdmin connection to remote database 
 http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 
-4.Connect EC2 and RDS
+4. Connect EC2 and RDS
 https://medium.com/@justinminh225/venture-into-amazon-web-service-deployment-with-ec2-and-rds-postgres-from-a-z-d3369f16e99d
+*Set environments variables
+https://stackoverflow.com/questions/28643573/how-to-set-an-environment-variable-in-amazon-ec2
 
+* Create VPC
+http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Tutorials.WebServerDB.CreateVPC.html
 5. Using Amazon Linux AMI command line, download remote git repository
 
-6.Run application, webserver hosting on localhost:5000
+6. Run application, webserver hosting on localhost:5000
 
-7.Download NGINX to direct all traffic to webserver
+7. Download NGINX to direct all traffic to webserver
