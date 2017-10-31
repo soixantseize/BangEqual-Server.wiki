@@ -6,9 +6,10 @@ Amazon EC2 Instructions
 http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-net-core-web-app-on-aws-running-linux-with-dynamodb-part-2/
 * Make sure you already have security groups and subnets configured first
 
+
 2. Create RDS Instance and use Postgres 9.4
 * Make sure you already have security groups and subnets configured first
-
+* Restore DB from? dump file
 
 3. Using pdAdmin create a .dump file from local database and restore it to remote db
 * Establish new pgAdmin connection to remote database 
