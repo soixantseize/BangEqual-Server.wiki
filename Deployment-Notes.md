@@ -7,7 +7,8 @@ http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-ne
 * Make sure you already have security groups and subnets configured first
 
 2. Create RDS Instance and use Postgres 9.4
-*Use default security settings when creating RDS instance so that you can connect with pgAdmin
+* Make sure you already have security groups and subnets configured first
+
 
 3. Using pdAdmin create a .dump file from local database and restore it to remote db
 * Establish new pgAdmin connection to remote database 
