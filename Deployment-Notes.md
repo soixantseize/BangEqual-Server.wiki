@@ -12,7 +12,8 @@ http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-ne
 *Establish new pgAdmin connection to remote database 
 http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 
-4.Copy database connection string into EC2 environment variables
+4.Connect EC2 and RDS
+https://medium.com/@justinminh225/venture-into-amazon-web-service-deployment-with-ec2-and-rds-postgres-from-a-z-d3369f16e99d
 
 5. Using Amazon Linux AMI command line, download remote git repository
 
