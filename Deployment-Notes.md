@@ -9,12 +9,12 @@ http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-ne
 *Use default security settings when creating RDS instance so that you can connect with pgAdmin
 
 3. Using pdAdmin create a .dump file from local database and restore it to remote db
-*Establish new pgAdmin connection to remote database 
+* Establish new pgAdmin connection to remote database 
 http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 
 4. Connect EC2 and RDS
 https://medium.com/@justinminh225/venture-into-amazon-web-service-deployment-with-ec2-and-rds-postgres-from-a-z-d3369f16e99d
-*Set environments variables
+* Set environments variables
 https://stackoverflow.com/questions/28643573/how-to-set-an-environment-variable-in-amazon-ec2
 
 * Create VPC
