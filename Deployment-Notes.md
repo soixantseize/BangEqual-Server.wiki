@@ -2,14 +2,20 @@ Heroku Dyno Instuctions
 
 Amazon EC2 Instructions
 
-1. Create EC2 Instance and install .Net Core 1.1
+1. Create EC2 Instance, Amazon Linux AMI free tier and install .Net Core 1.1 and Git
 http://blogs.catapultsystems.com/khayes/archive/2016/12/13/howto-build-an-asp-net-core-web-app-on-aws-running-linux-with-dynamodb-part-2/
 
 2.Create RDS Instance and use Postgres 9.4
 *Use default security settings when creating RDS instance so that you can connect with pgAdmin
 
-3.Using pdAdmin create a .dump file from local database
-
-4.Using pgAdmin restore remote database from local dump file
+3.Using pdAdmin create a .dump file from local database and restore it to remote db
 *Establish new pgAdmin connection to remote database 
 http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
+
+4.Copy database connection string into EC2 environment variables
+
+5. Using Amazon Linux AMI command line, download remote git repository
+
+6.Run application, webserver hosting on localhost:5000
+
+7.Download NGINX to direct all traffic to webserver
